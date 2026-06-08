@@ -1,0 +1,167 @@
+* {
+    font-family: arial;
+    padding: 0;
+}
+
+body {
+    background-image: url(imagens/fundo.jpeg);
+}
+
+
+
+.link {
+    color: white;
+    margin: 40px;
+    font-size: larger;
+    font-weight: 700;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.campo {
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 95%;
+    background-color: #5c463d;
+}
+
+.titulo {
+    color: white;
+    font-weight: 900;
+}
+
+.texto {
+    color: white;
+    width: 90%;
+    margin: 0 0 40px 40px;
+    font-size: larger;
+}
+
+hr {
+    width: 97%;
+    margin-bottom: 40px;
+}
+
+table {
+    width: 95%;
+    height: 300px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+
+    border: 5px solid #47362f;
+
+    th,
+    td {
+        font-size: larger;
+        color: white;
+        border: 5px solid #47362f;
+    }
+}
+
+
+
+.lista {
+    list-style-type: square;
+    margin-bottom: 40px;
+
+    li {
+        list-style-type: square;
+        color: white;
+        margin-left: 50px;
+        font-size: larger;
+    }
+}
+
+.video {
+    height: 400px;
+    width: 95%;
+    margin: 20px 40px 40px 40px;
+    border-radius: 10px;
+}
+
+.audio {
+    margin: 40px;
+}
+
+.mapa {
+    margin: 0px 40px 40px 40px;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+/*formatacao pag 2*/
+.body2 {
+    background-image: url(imagens/Corrupcao.png);
+    .campo {
+        background-color: #220157;
+    }
+
+.cards{
+    display: flex;
+    margin-bottom: 40px;
+.login {
+    border-radius: 10px;
+    margin: 0 auto;
+    width: 40%;
+    background-color: #220157;
+
+    .mundo{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        margin: 10px;
+        .personagem{
+            margin: 0 45px;
+        }
+
+        .dificuldade{
+            width: 500px;
+            height: 40px;
+            border-radius: 10px;
+            font-size: larger;
+            option{
+                font-size: larger;
+            }
+        }
+    }
+
+
+    /*dados do login*/
+    .dados {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        align-items: center;
+        
+        .dado {
+            input {
+                width: 500px;
+                height: 35px;
+                border-radius: 10px;
+            }
+        }
+    }
+    .botao {
+        margin: 40px 0 0 0;
+        width: 350px;
+        height: 50px;
+        border-radius: 10px;
+    }
+}
+    
+}    
+
+
+
+}

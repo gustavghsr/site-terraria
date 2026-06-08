@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terraria</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="imagens/Arvore - Icon.ico">
+</head>
+
+<body class="body2">
+    <header>
+        <a class="link" href="index.html">VOLTAR</a>
+        <img src="imagens/Site-logo-corruption.png" alt="">
+    </header>
+
+    <section class="cards">
+
+
+
+    <fieldset class="login">
+        <legend>
+            <h2 class="titulo">Criação de Mundo:</h2>
+        </legend>
+
+        <div class="mundo">
+            <h2 class="titulo">Seleção de Classes:</h2>
+
+            <div class="classes">
+                <label for="classe-melee" class="personagem">
+                    <input id="classe-melee" name="classe-selecionada" type="radio">
+                    <img src="imagens/meele.webp" alt="Classe Melee">
+                </label>
+                
+                <label for="classe-ranged" class="personagem">
+                    <input id="classe-ranged" name="classe-selecionada" type="radio">
+                    <img src="imagens/ranged.webp" alt="Classe Ranged">
+                </label>
+                
+                <label for="classe-summoner" class="personagem">
+                    <input id="classe-summoner" name="classe-selecionada" type="radio">
+                    <img src="imagens/summoner.webp" alt="Classe Summoner">
+                </label>
+                
+                <label for="classe-magic" class="personagem">
+                    <input id="classe-magic" name="classe-selecionada" type="radio">
+                    <img src="imagens/magic.webp" alt="Classe Mágica">
+                </label>
+            </div>
+            
+
+            <div class="biomas">
+                <h2 class="titulo">Bioma Maligno:</h2>
+                <label for="bioma-carmim">
+                    <h3 style="color: white;" >Carmim:</h3>
+                    <input type="radio" id="bioma-carmim"  name="biomas-malignos">
+                    <img src="imagens/BiomaCarmim.webp" alt="Carmim">
+                </label><br><br>
+                
+                <label for="bioma-corrupcao">
+                    <h3 style="color: white;" >Corrupção:</h3>
+                    <input type="radio" id="bioma-corrupcao" name="biomas-malignos">
+                    <img src="imagens/BiomaCorrupcao.png" alt="Corrupção">
+                </label>
+            </div>
+
+            <div>
+                <h2 class="titulo">Dificuldade:</h2>
+                <label for="dificuldade">
+                    <select class="dificuldade" name="dificuldade" id="dificuldade">
+                        <option>Jornada</option>
+                        <option>Clássico</option>
+                        <option>Períto</option>
+                        <option>HardCore</option>
+                    </select>
+                </label>
+            </div>
+
+
+                
+                <label for="botao">
+                    <input class="botao" type="submit" value="Criar" id="botao" name="botao"/><br><br>
+                </label>
+
+        </div>
+
+
+
+    </fieldset>
+
+    <fieldset class="login">
+        <legend>
+            <h2 class="titulo">Login:</h2>
+        </legend>
+
+        <div class="dados">
+            <label class="dado" for="nickname">
+                <h2 style="color: white;">Nick Name:</h2>
+                <input type="text" id="nickname" name="nickname">
+            </label>
+
+            <label class="dado" for="idade">
+                <h2 style="color: white;">Idade: </h2>
+                <input type="number" id="idade" name="idade">
+            </label>
+
+            <label class="dado" for="email">
+                <h2 style="color: white;">Email: </h2>
+                <input type="email" placeholder="@gmail" id="email" name="email">
+            </label>
+
+            <label class="dado" for="senha">
+                <h2 style="color: white;">senha:</h2>
+                <input type="password" id="senha" name="senha">
+            </label>
+            <label for="botao">
+                <input class="botao" type="submit" value="Enviar" id="botao" name="botao"/><br><br>
+            </label>
+        </div>
+    </fieldset>
+
+    </section>
+
+</body>
+
+</html>
